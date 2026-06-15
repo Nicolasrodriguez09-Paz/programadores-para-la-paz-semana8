@@ -1,0 +1,7 @@
+1. Usar contraseñas seguras y cambiarlas periódicamente.
+2. No compartir datos personales de los usuarios sin autorización.
+3. Asignar roles y permisos para que cada usuario acceda solo a lo que le 
+corresponde.
+4. Mantener el sistema actualizado para corregir fallos de seguridad.
+5. Realizar copias de seguridad de la información para evitar la pérdida de 
+datos.

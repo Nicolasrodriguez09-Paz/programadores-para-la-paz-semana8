@@ -1,0 +1,13 @@
+¿Qué información muestra cada comando?
+
+- uname -a: Muestra información completa del sistema, como el nombre del sistema operativo, la versión del kernel, la arquitectura del procesador y 
+otros detalles técnicos.
+
+- whoami: Muestra el nombre del usuario que está utilizando actualmente el 
+sistema.
+
+¿Por qué es útil conocer información del sistema cuando se administra un 
+servidor?
+
+Porque ayuda a identificar el sistema y el usuario activo para administrar 
+el servidor correctamente.
